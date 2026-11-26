@@ -3,11 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
-<title>Redirecting…</title>
-</head>
-<body>
-<p id="m">Redirecting…</p>
-<script id="maria-links" type="application/json">{"cheesy-rotini-pasta-with-garlic-butter-sauce-and-ground-beef":"https://lifewithtom.com/cheesy-rotini-pasta-with-garlic-butter-sauce-and-ground-beef/","cheesy-taco-potatoes":"https://lifewithtom.com/cheesy-taco-potatoes/","chunky-ground-beef-and-potato-soup":"https://lifewithtom.com/chunky-ground-beef-and-potato-soup/","classic-ground-beef-soup":"https://lifewithtom.com/classic-ground-beef-soup/","creamy-rotel-pasta-with-ground-beef":"https://lifewithtom.com/creamy-rotel-pasta-with-ground-beef/","delicious-ground-beef-orzo-with-tomato-cream-sauce":"https://lifewithtom.com/delicious-ground-beef-orzo-with-tomato-cream-sauce/","easy-cheesy-ground-beef-enchiladas":"https://lifewithtom.com/easy-cheesy-ground-beef-enchiladas/","easy-cheesy-ground-beef-quesadillas":"https://lifewithtom.com/easy-cheesy-ground-beef-quesadillas/","french-onion-ground-beef-rice-casserole":"https://lifewithtom.com/french-onion-ground-beef-rice-casserole/","garlic-butter-beef-cheesy-bowtie-pasta":"https://lifewithtom.com/garlic-butter-beef-cheesy-bowtie-pasta/"}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lifewithtom.com</title>
+<style>html,body{margin:0;background:#fff}</style>
+<script id="maria-links" type="application/json">{"cheesy-rotini-pasta-with-garlic-butter-sauce-and-ground-beef":"https://lifewithtom.com/cheesy-rotini-pasta-with-garlic-butter-sauce-and-ground-beef/","cheesy-taco-potatoes":"https://lifewithtom.com/cheesy-taco-potatoes/","chunky-ground-beef-and-potato-soup":"https://lifewithtom.com/chunky-ground-beef-and-potato-soup/","classic-ground-beef-soup":"https://lifewithtom.com/classic-ground-beef-soup/","creamy-rotel-pasta-with-ground-beef":"https://lifewithtom.com/creamy-rotel-pasta-with-ground-beef/","delicious-ground-beef-orzo-with-tomato-cream-sauce":"https://lifewithtom.com/delicious-ground-beef-orzo-with-tomato-cream-sauce/","easy-cheesy-ground-beef-enchiladas":"https://lifewithtom.com/easy-cheesy-ground-beef-enchiladas/","easy-cheesy-ground-beef-quesadillas":"https://lifewithtom.com/easy-cheesy-ground-beef-quesadillas/","french-onion-ground-beef-rice-casserole":"https://lifewithtom.com/french-onion-ground-beef-rice-casserole/","garlic-butter-beef-cheesy-bowtie-pasta":"https://lifewithtom.com/garlic-butter-beef-cheesy-bowtie-pasta/","crockpot-mexican-shredded-beef-tacos":"https://lifewithtom.com/crockpot-mexican-shredded-beef-tacos/","crockpot-pot-roast-sliders":"https://lifewithtom.com/crockpot-pot-roast-sliders/","crockpot-tomato-soup":"https://lifewithtom.com/crockpot-tomato-soup/","delicious-sweet-hawaiian-crockpot-chicken":"https://lifewithtom.com/delicious-sweet-hawaiian-crockpot-chicken/","easter-crockpot-candy":"https://lifewithtom.com/easter-crockpot-candy/"}</script>
 <script>
 (function () {
   var links = JSON.parse(document.getElementById("maria-links").textContent);
@@ -16,7 +15,7 @@
   try { slug = decodeURIComponent(parts.shift() || ""); } catch (e) {}
   slug = slug.toLowerCase().replace(/\/+$/, "");
   var to = links[slug];
-  if (!to) { document.title = "Page not found"; document.getElementById("m").textContent = "Page not found."; return; }
+  if (!to) { document.title = "Page not found"; document.addEventListener("DOMContentLoaded", function () { document.body.textContent = "Page not found."; }); return; }
   var extra = parts.filter(Boolean).join("&");
   if (extra) {
     var h = to.indexOf("#"), hash = h < 0 ? "" : to.slice(h), u = h < 0 ? to : to.slice(0, h);
@@ -25,5 +24,7 @@
   location.replace(to);
 })();
 </script>
+</head>
+<body>
 </body>
 </html>
